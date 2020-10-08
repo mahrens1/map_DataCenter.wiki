@@ -5,3 +5,4 @@ I am sitting down thinking of what the map should look like. I have made a littl
 
 ## 10/07/2020 : 2D Map Layout Created
 I grabbed out my graphic notebook and started drawing out a basic sketch. I made a small layout that would be suitable for smaller teams. I wanted some cover that would seem like a it belongs in a data center, but at the same time wasn't confusing for players. Which would make it harder to learn. So I added a little amount of cover that would promote basic flow. Below I will have a the layout.
+![](https://mahrens319183920.files.wordpress.com/2020/10/lo_datacenter.png)
