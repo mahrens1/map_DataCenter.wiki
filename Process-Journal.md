@@ -12,3 +12,11 @@ I went into Trenchbroom and created the greybox for the map. I had a little stru
 
 Below is a link to a video where I do a quick run-through of the greybox. 
 [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=OQeIrl5PQBI)](https://youtu.be/OQeIrl5PQBI)
+
+## 10/16/2020
+People playtested the map for the first time. There were a few issues trying to get it started. Once everyone was in the map, they ran around and stated that there were light problems and the map was really dark. They also pointed out that it was abnormally large and seemed too big.
+
+## 10/19/2020
+I decided to change the main room of the map. I shortened it to promote a bit more close quarter gameplay. 
+![](https://mahrens319183920.files.wordpress.com/2020/10/mainroom_before.png?strip=info&w=795)
+![](https://mahrens319183920.files.wordpress.com/2020/10/mainroom_after.png?strip=info&w=801)
