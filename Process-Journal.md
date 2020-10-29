@@ -32,3 +32,13 @@ The hallways seemed to be their own closed off section of the map. To make them 
 
 ## 10/27/2020 : Playtest #2
 After the second round of playtesting I went back through the map and changed a few things. The one main concern was the length of the hallways ( [here](https://forms.office.com/Pages/AnalysisPage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAASUOnl9UMENIUUxUSEhaQ0xVTFkyRkdJTVE3TVNLSS4u&AnalyzerToken=8LCi3ocgkbWkH4nwoGb0Vl95E76dabMU) is a link to the results). So I went through and shortened them by a significant amount. And I also decreased the width of them. Then I fixed the lighting. Added more lights to brighten up a majority of the map. On some of the more close quarter areas I left the lights dim to create a scary mood, the one where you don't know what might be around the corner. I then thought that the map needed some more verticality. That's where the newest section comes into play. The pipeline is an area of the Data Center that was previously used by scavengers to avoid the buildings defenses. This area has two ways to get in. A drop down in the center hallway and a whole in the ground inside of the main room. However the only way out of the pipeline is through the whole in the main room. 
+
+## 10/28/2020 : Lighting
+![](https://mahrens319183920.files.wordpress.com/2020/10/secondfloor_lighting.png?strip=info&w=801)
+
+The image above is the second floor of the main room. I textured the data-pillars with a compute wire texture (in the center) and a rusted circuit board texture (on the sides). This made it clear that the player is in a space that was once a place where important information was kept. Then I made sure to light up the whole area. This is so you can make out objects clearly. For example, the corners that have health and ammo are well lit so that the player knows where they are, making it easier for them to run and pick them up.
+
+## 10/29/2020 : Final Run-through Video 
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_TAY-U9eACg)](https://youtu.be/q9vMyD8KfMw)
+
+In the video above, I make my last run-through of the map. Talking about some of the key design points.
